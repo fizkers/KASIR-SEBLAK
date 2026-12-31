@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kasir-seblak-v1';
+const CACHE_NAME = 'kasir-seblak-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
